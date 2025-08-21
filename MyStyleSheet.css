@@ -1,0 +1,22 @@
+body {
+  background-color: #fdf4dc;
+  font-family:"Times New Roman", Times, serif;
+  font-size: 12pt;
+  color: #800000; /*Dark maroon for body text*/
+  text-align: center; /*Keeps paragraphs left-aligned*/
+} 
+h1 {
+  display: inline-block; /*Shrinks width to fit text*/ 
+  font-size: 32pt
+  color: red;
+  padding: 5px 10px
+  margin: 20px auto
+}
+p{
+  font-family: "Times New Roman", Times, Serif;
+  font-size: 12pt;
+}
+ol {
+ text-align: left
+}
+  
